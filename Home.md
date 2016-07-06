@@ -1,1 +1,1 @@
-Welcome to the ember-time-machine wiki!
+Welcome to the Ember Time Machine wiki!
