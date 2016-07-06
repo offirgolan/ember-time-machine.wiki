@@ -1,3 +1,4 @@
+- [[Home|home]]
 - [[Usage|usage]]
 - [[Options|options]]
  - [[ignoredproperties|options#ignoredproperties--array-]]
